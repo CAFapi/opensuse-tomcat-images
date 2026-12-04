@@ -193,18 +193,18 @@
                     <imageManagement>
                         <image>
                             <repository>${dockerHubPublic}/cafapi/opensuse-jre17</repository>
-                            <tag>7.0.6</tag>
-                            <digest>sha256:eaf1e6d9ce99c53232c6e195d1379cb70e12a2d470dec6fef64c7dd528f577fb</digest>
+                            <tag>7.0.7</tag>
+                            <digest>sha256:0055fba33bfeeb8b9be37b2fed3530986c697632fd352c9e939af100ee1c5a30</digest>
                         </image>
                         <image>
                             <repository>${dockerHubPublic}/cafapi/opensuse-jre21</repository>
-                            <tag>7.0.6</tag>
-                            <digest>sha256:97ee5116514923f95033258ed3bdeee1fce008c4a1d4682ecbee9ee06a17cab9</digest>
+                            <tag>7.0.7</tag>
+                            <digest>sha256:73057bb575166e53f2acb83f82d9bf61651d69c71107e8cf09b85f1cf1730aec</digest>
                         </image>
                         <image>
                             <repository>${dockerHubPublic}/cafapi/opensuse-jre25</repository>
-                            <tag>7.0.6</tag>
-                            <digest>sha256:ff363491817b1a1dfcc21ca8a49c5debdc915e6dffbc5098777ffa4e71208df6</digest>
+                            <tag>7.0.7</tag>
+                            <digest>sha256:7bcfa7819a705d6fd368ecacca3a935d79650e8325346148a17b175aa75b3856</digest>
                         </image>
                         <image>
                             <repository>${dockerHubPublic}/opensuse/leap</repository>
